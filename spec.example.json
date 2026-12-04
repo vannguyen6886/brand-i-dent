@@ -1,0 +1,277 @@
+{
+ "title": "Chương trình đào tạo nội bộ AI Claude – I-Dent",
+ "footer": "Nha khoa I-Dent  |  Đào tạo nội bộ AI Claude  |  Tài liệu nội bộ",
+ "logo_gold": "",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "NHA KHOA I-DENT  ·  ĐÀO TẠO NỘI BỘ",
+   "title": "Chương trình đào tạo AI Claude",
+   "subtitle": "Dành cho trưởng bộ phận I-Dent Group",
+   "pills": [
+    "Khóa 1",
+    "4 buổi thực hành",
+    "Khai giảng 15/12/2026"
+   ],
+   "meta": "nhakhoaident.com  |  Tài liệu nội bộ",
+   "notes": "Chào mở đầu: mục tiêu chương trình và cam kết của Ban Giám đốc. Toàn bộ số liệu trong bản mẫu là giả lập."
+  },
+  {
+   "type": "agenda",
+   "subtitle": "3 phần, 15 slide, khoảng 20 phút trình bày",
+   "notes": "Điểm qua 3 phần. Nhấn mạnh phần 3 là phần cần Ban Giám đốc quyết định."
+  },
+  {
+   "type": "section",
+   "title": "Bối cảnh và mục tiêu",
+   "subtitle": "Vì sao cần chương trình và đích đến sau 4 buổi",
+   "notes": "Chuyển phần 1."
+  },
+  {
+   "type": "stats",
+   "title": "Việc lặp lại chiếm 14 giờ mỗi tuần của trưởng bộ phận",
+   "items": [
+    {
+     "number": "9",
+     "unit": "giờ mỗi tuần",
+     "text": "soạn báo cáo và tổng hợp số liệu"
+    },
+    {
+     "number": "5",
+     "unit": "giờ mỗi tuần",
+     "text": "soạn thông báo, SOP và nội dung"
+    },
+    {
+     "number": "2/3",
+     "unit": "số bộ phận",
+     "text": "chưa có quy trình làm việc với AI"
+    }
+   ],
+   "source": "Nguồn: khảo sát nhanh 14 trưởng bộ phận, 11/2026 [số liệu mẫu]",
+   "notes": "Nêu vấn đề. Số liệu là mẫu, thay bằng khảo sát thật."
+  },
+  {
+   "type": "compare",
+   "title": "Từ làm thủ công sang làm việc có Claude hỗ trợ",
+   "left": {
+    "title": "Hiện tại",
+    "items": [
+     "Báo cáo tuần làm lại từ đầu",
+     "Mỗi người một mẫu SOP",
+     "Dữ liệu rải rác nhiều file"
+    ]
+   },
+   "right": {
+    "title": "Sau chương trình",
+    "items": [
+     "Báo cáo dựng từ mẫu chuẩn",
+     "SOP cùng một khung",
+     "Dữ liệu tổng hợp trong Project"
+    ]
+   },
+   "notes": "So sánh trước và sau."
+  },
+  {
+   "type": "statement",
+   "statement": "Sau 4 buổi, mỗi trưởng bộ phận tự chạy được [[3 quy trình]] có Claude hỗ trợ",
+   "subtitle": "14 trưởng bộ phận  ·  mỗi buổi 2 giờ  ·  mỗi bộ phận có 1 Project Claude riêng",
+   "notes": "Mục tiêu đo được, không phải học cho biết."
+  },
+  {
+   "type": "section",
+   "title": "Lộ trình và ứng dụng",
+   "subtitle": "Học thế nào và áp dụng vào việc nào",
+   "notes": "Chuyển phần 2."
+  },
+  {
+   "type": "timeline",
+   "title": "Bốn buổi đi từ làm quen đến tự chạy quy trình",
+   "items": [
+    {
+     "k": "BUỔI 1",
+     "date": "15/12/2026",
+     "title": "Làm quen Claude",
+     "text": "Project, tệp đính kèm, an toàn dữ liệu"
+    },
+    {
+     "k": "BUỔI 2",
+     "date": "22/12/2026",
+     "title": "Báo cáo và phân tích",
+     "text": "Đọc file Excel, tìm điểm bất thường"
+    },
+    {
+     "k": "BUỔI 3",
+     "date": "29/12/2026",
+     "title": "SOP, KPI, nội dung",
+     "text": "Soạn quy trình, checklist, tiêu chí"
+    },
+    {
+     "k": "BUỔI 4",
+     "date": "05/01/2027",
+     "title": "Tự động hóa, tổng kết",
+     "text": "Đóng gói quy trình, báo cáo 5 phút"
+    }
+   ],
+   "notes": "Mỗi buổi 14:00 – 16:00, có sản phẩm đầu ra."
+  },
+  {
+   "type": "cards",
+   "title": "Mỗi bộ phận bắt đầu bằng một bài toán thật",
+   "cols": 4,
+   "items": [
+    {
+     "icon": "Chat",
+     "title": "Dentmark",
+     "text": "Kế hoạch nội dung, báo cáo kênh, kịch bản tư vấn"
+    },
+    {
+     "icon": "Chart",
+     "title": "Metadent",
+     "text": "Phân tích đơn Shopee, TikTok Shop, mô tả sản phẩm"
+    },
+    {
+     "icon": "Tool",
+     "title": "I-Tech Lab",
+     "text": "Checklist kiểm tra phục hình, SOP giao nhận"
+    },
+    {
+     "icon": "Home",
+     "title": "3 chi nhánh",
+     "text": "Báo cáo chi nhánh, KPI lễ tân, thông báo nội bộ"
+    }
+   ],
+   "notes": "Mang một việc thật đến buổi 1."
+  },
+  {
+   "type": "bars",
+   "title": "Thời gian tiết kiệm dự kiến theo loại công việc",
+   "items": [
+    {
+     "label": "Báo cáo tuần",
+     "value": 6,
+     "display": "6 giờ",
+     "hl": true
+    },
+    {
+     "label": "Tổng hợp số liệu",
+     "value": 4,
+     "display": "4 giờ"
+    },
+    {
+     "label": "Soạn thông báo, nội dung",
+     "value": 3,
+     "display": "3 giờ"
+    },
+    {
+     "label": "SOP, KPI",
+     "value": 2,
+     "display": "2 giờ"
+    }
+   ],
+   "source": "Giờ tiết kiệm mỗi tuần, ước tính sau khóa học [số liệu mẫu]",
+   "notes": "Đây là ước tính, sẽ đo lại sau 90 ngày."
+  },
+  {
+   "type": "section",
+   "title": "Quy định và đánh giá",
+   "subtitle": "Giữ an toàn dữ liệu và đo kết quả",
+   "notes": "Chuyển phần 3."
+  },
+  {
+   "type": "split",
+   "title": "Bốn quy tắc dữ liệu áp dụng từ buổi 1",
+   "subtitle": "Áp dụng cho giờ học và công việc hằng ngày.",
+   "items": [
+    {
+     "title": "Không nhập dữ liệu bệnh nhân",
+     "text": "Họ tên, số điện thoại, bệnh án, phim chụp, ảnh lâm sàng"
+    },
+    {
+     "title": "Chỉ dùng tài khoản công ty",
+     "text": "Áp dụng cho doanh thu, lương thưởng, KPI"
+    },
+    {
+     "title": "Có người duyệt trước khi đăng",
+     "text": "Nội dung chuyên môn do bác sĩ xác nhận"
+    },
+    {
+     "title": "Kiểm tra lại số liệu và nguồn",
+     "text": "Trước khi trình lãnh đạo hoặc giao việc"
+    }
+   ],
+   "notes": "Nhấn quy tắc 1."
+  },
+  {
+   "type": "table",
+   "title": "Kết quả được đo bằng sản phẩm thật của từng bộ phận",
+   "widths": [
+    22,
+    40,
+    38
+   ],
+   "header": [
+    "Tiêu chí",
+    "Chuẩn đạt",
+    "Cách đo"
+   ],
+   "rows": [
+    [
+     "Tham dự",
+     "Tối thiểu 3/4 buổi",
+     "Điểm danh từng buổi"
+    ],
+    [
+     "Sản phẩm",
+     "Nộp đủ sản phẩm các buổi đã học",
+     "Nộp trong 3 ngày sau buổi học"
+    ],
+    [
+     "Quy trình",
+     "Tối thiểu 3 quy trình có Claude hỗ trợ",
+     "Trình bày ở buổi 4"
+    ],
+    [
+     "Tuân thủ dữ liệu",
+     "Không vi phạm 4 quy tắc",
+     "Rà soát cuối khóa"
+    ]
+   ],
+   "notes": "Kết quả báo Ban Giám đốc."
+  },
+  {
+   "type": "closing",
+   "title": "Kính trình Ban Giám đốc duyệt 3 nội dung",
+   "items": [
+    {
+     "title": "Ngân sách tài khoản Claude",
+     "text": "14 trưởng bộ phận, 12 tháng: 84.000.000đ [số mẫu]"
+    },
+    {
+     "title": "Lịch học 4 buổi",
+     "text": "Thứ Ba, 14:00 – 16:00, khai giảng 15/12/2026"
+    },
+    {
+     "title": "Đưa kết quả vào đánh giá năng lực",
+     "text": "Áp dụng từ quý I/2027"
+    }
+   ],
+   "notes": "Chốt 3 quyết định."
+  },
+  {
+   "type": "thanks",
+   "title": "Xin cảm ơn",
+   "subtitle": "Cùng đưa AI vào công việc hằng ngày của I-Dent",
+   "contact": [
+    [
+     "Đầu mối",
+     "Nguyễn Đình Văn, Giám đốc Marketing Dentmark"
+    ],
+    [
+     "Website",
+     "nhakhoaident.com"
+    ]
+   ],
+   "notes": "Mở phần hỏi đáp."
+  }
+ ]
+}
